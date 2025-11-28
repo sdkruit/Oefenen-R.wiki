@@ -1,0 +1,1 @@
+Hier leer je de eerste stappen van R, o.a. openen van RStudio.
